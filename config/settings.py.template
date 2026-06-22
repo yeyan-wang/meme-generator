@@ -1,0 +1,55 @@
+"""
+配置文件 - 百度AI平台密钥与应用参数
+使用前请复制此文件为 settings.py 并替换为你自己的 API Key 和 Secret Key
+"""
+
+# ==================== 百度AI 平台密钥 ====================
+# 在 https://console.bce.baidu.com/ 获取
+BAIDU_APP_ID = "你的百度APP_ID"
+BAIDU_API_KEY = "你的百度API_KEY"
+BAIDU_SECRET_KEY = "你的百度SECRET_KEY"
+
+# ==================== 千帆大模型平台密钥（用于文心一言） ====================
+# 在 https://qianfan.cloud.baidu.com/ 创建，用于ERNIE系列大模型
+QIANFAN_API_KEY = "你的千帆ACCESS_KEY"
+# Secret Key（创建API Key时一起生成）
+QIANFAN_SECRET_KEY = "你的千帆SECRET_KEY"
+
+# ==================== 文心一言模型配置 ====================
+# 模型名称：ERNIE-Bot（已验证可用）；可选：ERNIE-4.0-Turbo-8K / ERNIE-3.5-8K
+ERNIE_MODEL = "ERNIE-Bot"
+
+# ==================== 应用默认参数 ====================
+APP_NAME = "智能表情包生成器"
+APP_VERSION = "1.0.0"
+DEVELOPER = "吴楚勃"
+STUDENT_ID = "423830213"
+
+# 默认输出路径
+OUTPUT_DIR = "output"
+
+# 默认表情包尺寸
+DEFAULT_MEME_WIDTH = 512
+DEFAULT_MEME_HEIGHT = 512
+
+# 默认字体大小
+DEFAULT_FONT_SIZE = 36
+
+# 默认配文位置：top / bottom / center
+DEFAULT_TEXT_POSITION = "bottom"
+
+# 默认文案风格：沙雕 / 文艺 / 毒舌 / 温馨
+DEFAULT_MEME_STYLE = "沙雕"
+
+# 文字颜色（白色）与描边颜色（黑色）
+DEFAULT_TEXT_COLOR = (255, 255, 255)
+DEFAULT_STROKE_COLOR = (0, 0, 0)
+
+# 背景遮罩透明度
+DEFAULT_BG_OVERLAY = 0.3
+
+# 最大文案字数
+DEFAULT_MAX_TEXT_LENGTH = 20
+
+# 支持的图片格式
+SUPPORTED_FORMATS = ["*.png", "*.jpg", "*.jpeg", "*.bmp", "*.webp"]
